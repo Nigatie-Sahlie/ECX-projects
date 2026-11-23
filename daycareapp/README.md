@@ -1,5 +1,7 @@
 # DaycareApp
 
+**Live demo:** [http://54.246.254.169/](http://54.246.254.169/)
+
 DaycareApp is a full-stack, multi-tenant daycare management platform. It gives daycare administrators, staff, and parents a shared system for managing children, classrooms, attendance, daily reports, announcements, schedules, events, and communication.
 
 The implementation is a working portfolio application with a containerized development environment, database migrations, role-based access control, integration tests, and a GitHub Actions deployment pipeline.

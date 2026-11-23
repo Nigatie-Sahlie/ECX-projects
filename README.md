@@ -8,6 +8,8 @@ Software engineering projects by **Nigatie Sahlie**, focused on building practic
 
 [`daycareapp/`](daycareapp/) is a full-stack multi-daycare management platform built with:
 
+- **Live demo:** [http://54.246.254.169/](http://54.246.254.169/)
+
 - **Backend:** ASP.NET Core 8 Minimal API
 - **Frontend:** React 18 with Vite
 - **Database:** PostgreSQL 16 and Entity Framework Core migrations
