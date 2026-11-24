@@ -60,8 +60,8 @@ export default function Home() {
           <a href="#families" onClick={() => setMenuOpen(false)}>Parents</a>
         </nav>
         <div className="portal-header-actions">
-          <Link className="btn" to="/login">Admin login <span aria-hidden="true">→</span></Link>
-          <span className="portal-profile" aria-hidden="true">✦</span>
+          <Link className="btn" to="/login"> Log In <span aria-hidden="true">→</span></Link>
+          {/* <span className="portal-profile" aria-hidden="true">✦</span> */}
         </div>
         <button className="portal-menu" type="button" aria-label={menuOpen ? 'Close navigation' : 'Open navigation'} aria-expanded={menuOpen} onClick={() => setMenuOpen((open) => !open)}>☰</button>
       </header>
@@ -73,8 +73,8 @@ export default function Home() {
             <h1>Run your daycare confidently, keep every family connected.</h1>
             <p>KidSyncApp helps early childcare educators streamline live attendance, parent communication, and developmental milestones in one trusted hub. Families stay delighted, and teachers regain hours every week.</p>
             <div className="portal-actions">
-              <Link className="btn" to="/login"><span aria-hidden="true">↪</span> Sign in to portal</Link>
-              <a className="btn ghost" href="#enrollment">Start registration <span aria-hidden="true">→</span></a>
+              <Link className="btn" to="/login"><span aria-hidden="true">↪</span>Sign In</Link>
+              <a className="btn ghost" href="#enrollment">Registor <span aria-hidden="true">→</span></a>
             </div>
             <div className="portal-trust">
               <span>♧ HIPAA &amp; FERPA aligned</span>
@@ -129,7 +129,7 @@ export default function Home() {
           <span className="portal-eyebrow amber">Get started today</span>
           <h2>Ready to register your daycare?</h2>
           <p>Ask your platform administrator for a daycare account setup, then sign in to complete your center onboarding, class roster imports, and guardian invitations.</p>
-          <div className="portal-actions"><Link className="btn" to="/login">Go to sign in</Link><button className="btn soft" type="button">Contact support team</button><small>◷ Setup takes less than 15 minutes</small></div>
+          <div className="portal-actions"><Link className="btn" to="/login">Sign In</Link><button className="btn soft" type="button">Contact support team</button><small>◷ Setup takes less than 15 minutes</small></div>
         </section>
 
         <section className="testimonials" aria-label="Customer testimonials">

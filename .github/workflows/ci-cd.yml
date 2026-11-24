@@ -24,19 +24,19 @@ jobs:
       postgres:
         image: postgres:16
         env:
-          POSTGRES_DB: daycare_test
+          POSTGRES_DB: daycareapp_test
           POSTGRES_USER: postgres
           POSTGRES_PASSWORD: postgres
         ports:
           - 5432:5432
         options: >-
-          --health-cmd "pg_isready -U postgres -d daycare_test"
+          --health-cmd "pg_isready -U postgres -d daycareapp_test"
           --health-interval 5s
           --health-timeout 5s
           --health-retries 10
     env:
-      DAYCARE_TEST_CONNECTION: "Host=localhost;Port=5432;Database=daycare_test;Username=postgres;Password=postgres"
-      ConnectionStrings__Default: "Host=localhost;Port=5432;Database=daycare_test;Username=postgres;Password=postgres"
+      DAYCARE_TEST_CONNECTION: "Host=localhost;Port=5432;Database=daycareapp_test;Username=postgres;Password=postgres"
+      ConnectionStrings__Default: "Host=localhost;Port=5432;Database=daycareapp_test;Username=postgres;Password=postgres"
       Cors__Origin: "http://localhost:5173"
       Jwt__Key: "ci-test-key-at-least-32-characters-long-123456"
       Jwt__Issuer: "daycareapp"

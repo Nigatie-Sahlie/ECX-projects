@@ -5,7 +5,6 @@ namespace DaycareApi;
 
 public class AppDb(DbContextOptions<AppDb> options, IHttpContextAccessor http) : DbContext(options)
 {
-    // Center of the signed-in user. Null for super_admin / background work (seeding).
     // Every tenant table is filtered by this, so one daycare can never read another's data.
     Guid? CurrentCenterId => Guid.TryParse(http.HttpContext?.User.FindFirstValue("cid"), out var g) ? g : null;
 

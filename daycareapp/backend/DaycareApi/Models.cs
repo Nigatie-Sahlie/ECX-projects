@@ -18,7 +18,7 @@ public class Center
 public class User
 {
     public Guid Id { get; set; } = Guid.NewGuid();
-    public Guid? CenterId { get; set; } // null only for super_admin
+    public Guid? CenterId { get; set; }     // null only for super_admin
     public string Email { get; set; } = "";
     public string PasswordHash { get; set; } = "";
     public string Role { get; set; } = "";
@@ -65,7 +65,7 @@ public class Guardian
 {
     public Guid Id { get; set; } = Guid.NewGuid();
     public Guid CenterId { get; set; }
-    public Guid? UserId { get; set; } // set when the guardian has a login
+    public Guid? UserId { get; set; }    // set when the guardian has a login
     public string FullName { get; set; } = "";
     public string? Phone { get; set; }
     public string? Email { get; set; }
